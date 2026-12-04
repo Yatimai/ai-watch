@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "mattpocock/skills",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'mattpocock', 'repo': 'skills'})"
+    },
+    {
+      "item_title": "andrewyng/openworker",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'andrewyng', 'repo': 'openworker'})"
+    },
+    {
+      "item_title": "cursor/plugins",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'cursor', 'repo': 'plugins'})"
+    },
+    {
+      "item_title": "Quoting Matthew Prince",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/3/matthew-prince/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 11406,
+  "duration_seconds": 51.609214067459106
+}
