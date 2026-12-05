@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "mattpocock/skills",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'mattpocock', 'repo': 'skills'})"
+    },
+    {
+      "item_title": "thesysdev/openui",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'thesysdev', 'repo': 'openui'})"
+    },
+    {
+      "item_title": "Niko1221/Strata",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'Niko1221', 'repo': 'Strata'})"
+    },
+    {
+      "item_title": "Quoting Lawrence Lessig",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/5/lawrence-lessig/'})"
+    },
+    {
+      "item_title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/4/talk-python/'})"
+    },
+    {
+      "item_title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/4/datasette-lite/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13314,
+  "duration_seconds": 54.54727745056152
+}
