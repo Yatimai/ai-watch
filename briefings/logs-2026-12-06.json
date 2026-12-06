@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-06",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "RinDig/icm-architect",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'RinDig', 'repo': 'icm-architect'})"
+    },
+    {
+      "item_title": "Niko1221/Strata",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'Niko1221', 'repo': 'Strata'})"
+    },
+    {
+      "item_title": "thesysdev/openui",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'thesysdev', 'repo': 'openui'})"
+    },
+    {
+      "item_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/5/datasette-agent/'})"
+    },
+    {
+      "item_title": "Quoting Joint statement from OpenAI and Anthropic",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12667,
+  "duration_seconds": 50.55065155029297
+}
