@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "Niko1221/Strata",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'Niko1221', 'repo': 'Strata'})"
+    },
+    {
+      "item_title": "thesysdev/openui",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'thesysdev', 'repo': 'openui'})"
+    },
+    {
+      "item_title": "RinDig/icm-architect",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'RinDig', 'repo': 'icm-architect'})"
+    },
+    {
+      "item_title": "LLM UI Smells & How to Avoid Them",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/7/llm-ui-smells/'})"
+    },
+    {
+      "item_title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/6/datasette-apps/'})"
+    },
+    {
+      "item_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/5/datasette-agent/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13633,
+  "duration_seconds": 53.31398296356201
+}
