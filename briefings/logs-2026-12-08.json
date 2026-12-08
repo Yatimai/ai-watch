@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-08",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "RinDig/icm-architect",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'RinDig', 'repo': 'icm-architect'})"
+    },
+    {
+      "item_title": "magnitudedev/magnitude",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'magnitudedev', 'repo': 'magnitude'})"
+    },
+    {
+      "item_title": "thesysdev/openui",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'thesysdev', 'repo': 'openui'})"
+    },
+    {
+      "item_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/7/llm/'})"
+    },
+    {
+      "item_title": "A web app for running live transcription through Cohere Transcribe 2",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/7/transcribe-2/'})"
+    },
+    {
+      "item_title": "datasette-llm 0.3a0",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/7/datasette-llm-2/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13949,
+  "duration_seconds": 54.91852807998657
+}
