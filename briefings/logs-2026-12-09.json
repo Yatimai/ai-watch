@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "magnitudedev/magnitude",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'magnitudedev', 'repo': 'magnitude'})"
+    },
+    {
+      "item_title": "hindsightai/hindsight",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'hindsightai', 'repo': 'hindsight'})"
+    },
+    {
+      "item_title": "BitterSecurity/Decepticon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'BitterSecurity', 'repo': 'Decepticon'})"
+    },
+    {
+      "item_title": "datasette 1.0a48",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/9/datasette/'})"
+    },
+    {
+      "item_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/9/dbshare-town/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13403,
+  "duration_seconds": 46.90342450141907
+}
