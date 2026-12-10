@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "hindsightai/hindsight",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'hindsightai', 'repo': 'hindsight'})"
+    },
+    {
+      "item_title": "magnitudedev/magnitude",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'magnitudedev', 'repo': 'magnitude'})"
+    },
+    {
+      "item_title": "Quoting Claude Model 4",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/10/claude-model-4/'})"
+    },
+    {
+      "item_title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12334,
+  "duration_seconds": 48.9304838180542
+}
