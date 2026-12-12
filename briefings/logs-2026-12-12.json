@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-12",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "hindsightai/hindsight",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'hindsightai', 'repo': 'hindsight'})"
+    },
+    {
+      "item_title": "XiaomingX/ai-money-maker-handbook",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'XiaomingX', 'repo': 'ai-money-maker-handbook'})"
+    },
+    {
+      "item_title": "Unpatched critical vulnerabilities in orjson",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/'})"
+    },
+    {
+      "item_title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12975,
+  "duration_seconds": 46.73901343345642
+}
