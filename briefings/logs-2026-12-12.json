@@ -7,39 +7,47 @@
   },
   "enrichment": [
     {
-      "item_title": "hindsightai/hindsight",
+      "item_title": "cloudflare/security-audit-skill",
       "source": "github",
       "tools_called": [
         "get_github_repo"
       ],
-      "reason": "get_github_repo({'owner': 'hindsightai', 'repo': 'hindsight'})"
+      "reason": "get_github_repo({'owner': 'cloudflare', 'repo': 'security-audit-skill'})"
     },
     {
-      "item_title": "XiaomingX/ai-money-maker-handbook",
+      "item_title": "mksglu/context-mode",
       "source": "github",
       "tools_called": [
         "get_github_repo"
       ],
-      "reason": "get_github_repo({'owner': 'XiaomingX', 'repo': 'ai-money-maker-handbook'})"
+      "reason": "get_github_repo({'owner': 'mksglu', 'repo': 'context-mode'})"
     },
     {
-      "item_title": "Unpatched critical vulnerabilities in orjson",
+      "item_title": "DietrichGebert/ponytail",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'DietrichGebert', 'repo': 'ponytail'})"
+    },
+    {
+      "item_title": "GPT-6.3 Astra",
       "source": "simon",
       "tools_called": [
         "fetch_url"
       ],
-      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/'})"
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/11/gpt-63-astra/'})"
     },
     {
-      "item_title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "item_title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "source": "simon",
       "tools_called": [
         "fetch_url"
       ],
-      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/'})"
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/'})"
     }
   ],
   "llm_calls": 2,
-  "total_tokens": 12975,
-  "duration_seconds": 46.73901343345642
+  "total_tokens": 13568,
+  "duration_seconds": 55.423617362976074
 }
