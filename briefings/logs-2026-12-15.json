@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "mksglu/context-mode",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'mksglu', 'repo': 'context-mode'})"
+    },
+    {
+      "item_title": "heygen-com/hyperframes",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'heygen-com', 'repo': 'hyperframes'})"
+    },
+    {
+      "item_title": "KeygraphHQ/shannon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'KeygraphHQ', 'repo': 'shannon'})"
+    },
+    {
+      "item_title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/14/refactoring-tables/'})"
+    },
+    {
+      "item_title": "Quoting Sarah Drasner",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/14/sarah-drasner/'})"
+    },
+    {
+      "item_title": "sqlite-utils 4.4",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/14/sqlite-utils/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 14259,
+  "duration_seconds": 52.00487542152405
+}
