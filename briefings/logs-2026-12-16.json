@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "heygen-com/hyperframes",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'heygen-com', 'repo': 'hyperframes'})"
+    },
+    {
+      "item_title": "BitterSecurity/Decepticon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'BitterSecurity', 'repo': 'Decepticon'})"
+    },
+    {
+      "item_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12012,
+  "duration_seconds": 49.387003898620605
+}
