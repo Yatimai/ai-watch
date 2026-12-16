@@ -7,6 +7,14 @@
   },
   "enrichment": [
     {
+      "item_title": "BitterSecurity/Decepticon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'BitterSecurity', 'repo': 'Decepticon'})"
+    },
+    {
       "item_title": "heygen-com/hyperframes",
       "source": "github",
       "tools_called": [
@@ -15,12 +23,20 @@
       "reason": "get_github_repo({'owner': 'heygen-com', 'repo': 'hyperframes'})"
     },
     {
-      "item_title": "BitterSecurity/Decepticon",
+      "item_title": "shanraisshan/claude-code-best-practice",
       "source": "github",
       "tools_called": [
         "get_github_repo"
       ],
-      "reason": "get_github_repo({'owner': 'BitterSecurity', 'repo': 'Decepticon'})"
+      "reason": "get_github_repo({'owner': 'shanraisshan', 'repo': 'claude-code-best-practice'})"
+    },
+    {
+      "item_title": "datasette 1.0a49",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/16/datasette/'})"
     },
     {
       "item_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -32,6 +48,6 @@
     }
   ],
   "llm_calls": 2,
-  "total_tokens": 12012,
-  "duration_seconds": 49.387003898620605
+  "total_tokens": 13343,
+  "duration_seconds": 47.963711977005005
 }
