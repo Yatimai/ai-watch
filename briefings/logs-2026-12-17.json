@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-17",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "BitterSecurity/Decepticon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'BitterSecurity', 'repo': 'Decepticon'})"
+    },
+    {
+      "item_title": "mattpocock/skills",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'mattpocock', 'repo': 'skills'})"
+    },
+    {
+      "item_title": "shanraisshan/claude-code-best-practice",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'shanraisshan', 'repo': 'claude-code-best-practice'})"
+    },
+    {
+      "item_title": "datasette-enrichments 0.7a0",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/16/datasette-enrichments/'})"
+    },
+    {
+      "item_title": "xkcd 3338: Internet Friends",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12661,
+  "duration_seconds": 49.82376551628113
+}
