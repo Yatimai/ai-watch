@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-20",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "Leonxlnx/cinetic",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'Leonxlnx', 'repo': 'cinetic'})"
+    },
+    {
+      "item_title": "google/GNM",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'google', 'repo': 'GNM'})"
+    },
+    {
+      "item_title": "debpalash/VoiceStudio",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'debpalash', 'repo': 'VoiceStudio'})"
+    },
+    {
+      "item_title": "Quoting Maciej Cegłowski",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/19/maciej-ceglowski/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12741,
+  "duration_seconds": 52.88335967063904
+}
