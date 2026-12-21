@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-21",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "Leonxlnx/cinetic",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'Leonxlnx', 'repo': 'cinetic'})"
+    },
+    {
+      "item_title": "google/GNM",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'google', 'repo': 'GNM'})"
+    },
+    {
+      "item_title": "debpalash/VoiceStudio",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'debpalash', 'repo': 'VoiceStudio'})"
+    },
+    {
+      "item_title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/'})"
+    },
+    {
+      "item_title": "Quoting Maciej Cegłowski",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/19/maciej-ceglowski/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13471,
+  "duration_seconds": 50.10582399368286
+}
