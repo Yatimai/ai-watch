@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-22",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "NVIDIA/NOCA",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'NVIDIA', 'repo': 'NOCA'})"
+    },
+    {
+      "item_title": "google/GNM",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'google', 'repo': 'GNM'})"
+    },
+    {
+      "item_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/21/claude-5-6/'})"
+    },
+    {
+      "item_title": "Quoting Artificial Analysis",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/21/artificial-analysis/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12221,
+  "duration_seconds": 49.156474351882935
+}
