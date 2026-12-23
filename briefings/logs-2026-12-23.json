@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "NVIDIA/NOCA",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'NVIDIA', 'repo': 'NOCA'})"
+    },
+    {
+      "item_title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'nextlevelbuilder', 'repo': 'ui-ux-pro-max-skill'})"
+    },
+    {
+      "item_title": "google/GNM",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'google', 'repo': 'GNM'})"
+    },
+    {
+      "item_title": "Quoting Boris Cherny",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/23/boris-cherny/'})"
+    },
+    {
+      "item_title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/22/opentelemetry-traces/'})"
+    },
+    {
+      "item_title": "NVIDIA/NOCA",
+      "source": "github",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://github.com/NVIDIA/NOCA'})"
+    },
+    {
+      "item_title": "google/GNM",
+      "source": "github",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://github.com/google/GNM'})"
+    },
+    {
+      "item_title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'})"
+    }
+  ],
+  "llm_calls": 3,
+  "total_tokens": 20951,
+  "duration_seconds": 65.52141690254211
+}
