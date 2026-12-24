@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-24",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "stablyai/orca",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'stablyai', 'repo': 'orca'})"
+    },
+    {
+      "item_title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'nextlevelbuilder', 'repo': 'ui-ux-pro-max-skill'})"
+    },
+    {
+      "item_title": "Datasette Edit (Datasette Advent Day 23)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/23/datasette-edit/'})"
+    },
+    {
+      "item_title": "Quoting Boris Cherny",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/23/boris-cherny/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 12690,
+  "duration_seconds": 49.79986333847046
+}
