@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-25",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "ccch1mneyyy/dsh-Go",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'ccch1mneyyy', 'repo': 'dsh-Go'})"
+    },
+    {
+      "item_title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'nextlevelbuilder', 'repo': 'ui-ux-pro-max-skill'})"
+    },
+    {
+      "item_title": "kalil0321/reverse-api-engineer",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'kalil0321', 'repo': 'reverse-api-engineer'})"
+    },
+    {
+      "item_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/25/building-datasette-plugins/'})"
+    },
+    {
+      "item_title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/24/dbshare-town/'})"
+    },
+    {
+      "item_title": "Datasette Edit (Datasette Advent Day 23)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/23/datasette-edit/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 14581,
+  "duration_seconds": 53.490015268325806
+}
