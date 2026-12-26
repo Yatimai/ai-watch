@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-26",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "kalil0321/reverse-api-engineer",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'kalil0321', 'repo': 'reverse-api-engineer'})"
+    },
+    {
+      "item_title": "Thysrael/Horizon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'Thysrael', 'repo': 'Horizon'})"
+    },
+    {
+      "item_title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'nextlevelbuilder', 'repo': 'ui-ux-pro-max-skill'})"
+    },
+    {
+      "item_title": "Quoting Sholto Douglas, Anthropic",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/26/sholto-douglas/'})"
+    },
+    {
+      "item_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/25/building-datasette-plugins/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13211,
+  "duration_seconds": 49.88596177101135
+}
