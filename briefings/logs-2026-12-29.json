@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-29",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "BitterSecurity/Decepticon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'BitterSecurity', 'repo': 'Decepticon'})"
+    },
+    {
+      "item_title": "0x0funky/agent-sprite-forge",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': '0x0funky', 'repo': 'agent-sprite-forge'})"
+    },
+    {
+      "item_title": "thisnick/agent-wechat",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'thisnick', 'repo': 'agent-wechat'})"
+    },
+    {
+      "item_title": "Endings and Beginnings",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/27/endings-and-beginnings/'})"
+    },
+    {
+      "item_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/27/hn-51072289/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13044,
+  "duration_seconds": 54.53420376777649
+}
