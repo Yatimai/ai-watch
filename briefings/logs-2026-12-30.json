@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "cursor/plugins",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'cursor', 'repo': 'plugins'})"
+    },
+    {
+      "item_title": "0x0funky/agent-sprite-forge",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': '0x0funky', 'repo': 'agent-sprite-forge'})"
+    },
+    {
+      "item_title": "BitterSecurity/Decepticon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'BitterSecurity', 'repo': 'Decepticon'})"
+    },
+    {
+      "item_title": "Quoting Helen Toner",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/30/helen-toner/'})"
+    },
+    {
+      "item_title": "Jarvis",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/30/jarvis/'})"
+    },
+    {
+      "item_title": "Quoting Amos Wenger",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/30/amos-wenger/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13153,
+  "duration_seconds": 69.69944787025452
+}
