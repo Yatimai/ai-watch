@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "mattpocock/skills",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'mattpocock', 'repo': 'skills'})"
+    },
+    {
+      "item_title": "firecrawl/firecrawl",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'firecrawl', 'repo': 'firecrawl'})"
+    },
+    {
+      "item_title": "KeygraphHQ/shannon",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'KeygraphHQ', 'repo': 'shannon'})"
+    },
+    {
+      "item_title": "Quoting Ben Collins",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2027/Jan/1/ben-collins/'})"
+    },
+    {
+      "item_title": "unkernel",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/31/unkernel/'})"
+    },
+    {
+      "item_title": "Grok 5 and River-1-Base",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2026/Dec/31/grok-5-river-1/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 13521,
+  "duration_seconds": 60.13991832733154
+}
