@@ -1,0 +1,45 @@
+{
+  "date": "2027-01-02",
+  "sources_status": {
+    "huggingface": "ok",
+    "github": "ok",
+    "simon": "ok"
+  },
+  "enrichment": [
+    {
+      "item_title": "mattpocock/skills",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'mattpocock', 'repo': 'skills'})"
+    },
+    {
+      "item_title": "shinyobjectz/raea",
+      "source": "github",
+      "tools_called": [
+        "get_github_repo"
+      ],
+      "reason": "get_github_repo({'owner': 'shinyobjectz', 'repo': 'raea'})"
+    },
+    {
+      "item_title": "No more trivial problems",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2027/Jan/2/trivial/'})"
+    },
+    {
+      "item_title": "2026 in LLMs: The year of tools in a loop",
+      "source": "simon",
+      "tools_called": [
+        "fetch_url"
+      ],
+      "reason": "fetch_url({'url': 'https://simonwillison.net/2027/Jan/1/2026-in-llms/'})"
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 11511,
+  "duration_seconds": 49.273890256881714
+}
